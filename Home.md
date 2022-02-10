@@ -3,7 +3,7 @@
 This is a tool I created to essentially, generate a bunch of text files to be used in OBS "Read from text" operation.
 Everything should be fairly self explanatory but that's why this wiki page exists to explain what's what.
 
-##Setup Area
+## Setup Area
 In this box you'll find two options to play with, Visible Groups and Folder Location. Visible Groups will toggle the visibility of the groups located below this box to either show 1, 2 or 4 groups (3 is not included because with this being used at a "Top 8 bracket" tool having 3 groups doesn't happen typically). As for folder location by clicking on the "..." button you'll be asked to select a folder. This is where all of your created text files will go into.
 
 ## Player Add, Player List, Clear Buttons and the Scoreboard (Right side)
